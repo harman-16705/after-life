@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-nano-dark text-nano-light antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+.glass-panel {
+  @apply bg-glass-bg backdrop-blur-lg border border-glass-border rounded-xl shadow-xl;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:ring-2 focus:ring-nano-accent transition-all text-white placeholder-gray-400;
+}
+
+.btn-primary {
+  @apply w-full py-3 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-lg font-semibold text-white hover:from-indigo-600 hover:to-purple-700 transition-all transform hover:scale-[1.02] shadow-lg;
+}
